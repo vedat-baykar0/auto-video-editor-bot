@@ -1,0 +1,191 @@
+[
+  {
+    "file": "Reklam - Kendim satın aldım. Tek Öğün 83. Gün 🥩🔥Bugün @yuvamet_bahcesehir  Bahçeşehir’de hem k.mp4",
+    "duration": 60.09,
+    "fps": 30.0,
+    "size": "720x1280",
+    "cuts": 0,
+    "cuts_per_min": 0.0,
+    "shot_sec": {
+      "n": 1,
+      "min": 60.09,
+      "median": 60.09,
+      "mean": 60.09,
+      "max": 60.09,
+      "p80": 60.09
+    },
+    "tempo": {
+      "open": 0,
+      "mid": 0,
+      "close": 60.09
+    },
+    "longest_shot": 60.09,
+    "black_frames": [],
+    "speech_gaps": 8,
+    "gap_sec_median": 0.53,
+    "silence_ratio": 0.068,
+    "language": "tr",
+    "segments": [
+      {
+        "t": 0.0,
+        "d": 5.2,
+        "text": "Bahçe şehirde hem kasap hem de böyle gelir hızgara yapabileceğiniz çok güzel bir yer burası."
+      },
+      {
+        "t": 5.4,
+        "d": 1.1,
+        "text": "Yuvam ettiyiz."
+      },
+      {
+        "t": 6.5,
+        "d": 2.9,
+        "text": "Kendimizi özel böyle seçimlerimizi yaptık."
+      },
+      {
+        "t": 9.6,
+        "d": 1.8,
+        "text": "Ama aynı zamanda burada menüler de var."
+      },
+      {
+        "t": 11.7,
+        "d": 2.6,
+        "text": "Kendi çiftleriniz mavi değil ama yerli besir."
+      },
+      {
+        "t": 14.2,
+        "d": 2.0,
+        "text": "Tabii yer bu balı kesilir. Hepsi balı kesilir."
+      },
+      {
+        "t": 16.3,
+        "d": 1.0,
+        "text": "Hepsi balı kesilir."
+      },
+      {
+        "t": 17.4,
+        "d": 0.2,
+        "text": "Peki gel."
+      },
+      {
+        "t": 18.1,
+        "d": 1.5,
+        "text": "Şu etten ne durduysak siz burada ol."
+      },
+      {
+        "t": 20.0,
+        "d": 0.8,
+        "text": "Gelin siz orada olasak."
+      },
+      {
+        "t": 21.1,
+        "d": 2.0,
+        "text": "Tamam o zaman sucuktan da bir dilim alalım."
+      },
+      {
+        "t": 23.7,
+        "d": 0.5,
+        "text": "Var harika."
+      },
+      {
+        "t": 24.5,
+        "d": 1.7,
+        "text": "İki kalemde düz köfte alalım."
+      },
+      {
+        "t": 26.4,
+        "d": 0.0,
+        "text": ""
+      },
+      {
+        "t": 26.8,
+        "d": 1.6,
+        "text": "Bugün biraz et ağırlıklı gideceğim."
+      },
+      {
+        "t": 28.5,
+        "d": 1.1,
+        "text": "Kendimi de iyi hissetmiyorum."
+      },
+      {
+        "t": 30.0,
+        "d": 2.8,
+        "text": "Pizzoladan başlarım. Baya da pizzolamıyorum."
+      },
+      {
+        "t": 33.0,
+        "d": 0.6,
+        "text": "Müsaadenizle."
+      },
+      {
+        "t": 33.8,
+        "d": 0.6,
+        "text": "Mantarda."
+      },
+      {
+        "t": 35.0,
+        "d": 0.9,
+        "text": "Mantarı da güzel."
+      },
+      {
+        "t": 36.2,
+        "d": 1.7,
+        "text": "Sucuğunu çok merak ediyorum buranın."
+      },
+      {
+        "t": 38.3,
+        "d": 2.0,
+        "text": "Bugün çok geçe kaldık aynı zamanda."
+      },
+      {
+        "t": 40.6,
+        "d": 1.3,
+        "text": "Neredeyse 6 oldu saat."
+      },
+      {
+        "t": 42.2,
+        "d": 0.8,
+        "text": "İnanılmaz açım."
+      },
+      {
+        "t": 43.2,
+        "d": 0.8,
+        "text": "Şöyle söyleyeyim."
+      },
+      {
+        "t": 44.2,
+        "d": 2.1,
+        "text": "Yani etlerin hepsi çok güzel pişirmişti."
+      },
+      {
+        "t": 46.6,
+        "d": 2.4,
+        "text": "Özellikle kuzul okum yumuş açıktı."
+      },
+      {
+        "t": 49.2,
+        "d": 2.1,
+        "text": "Köftesi de ortalamanın üstündeydi."
+      },
+      {
+        "t": 51.5,
+        "d": 2.7,
+        "text": "Ama buraya bir daha gelirsem kesin kuzul okum yerim."
+      },
+      {
+        "t": 54.2,
+        "d": 2.1,
+        "text": "Zaten en çok da kuzul okum satıyorlarmış."
+      },
+      {
+        "t": 56.5,
+        "d": 2.4,
+        "text": "Siz de buralardaysanız buraya gelmeyi unutmayın."
+      },
+      {
+        "t": 58.9,
+        "d": 0.9,
+        "text": "Görüşmek üzere."
+      }
+    ]
+  }
+]
